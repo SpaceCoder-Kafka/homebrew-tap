@@ -1,9 +1,9 @@
 cask "codex-co2" do
   arch arm: "arm64", intel: "x86_64"
 
-  version "0.6.3,43"
-  sha256 arm:   "99a92bb15202725f4b4ec67a752788c83737616013bd518db32085cd74d40619",
-         intel: "9bab64e9fc601fba858fa4536f1e95065e8adedfaefc659bcc3c4269e79df0b0"
+  version "0.7.0,52"
+  sha256 arm:   "936c3cfa0471c2665b7b0c2ec9d6112c21752fe0c3baafce291a13da36c03a87",
+         intel: "46939ea1105bc11509daced3614fa478ecf268b2b0256a9e816758d3c94e9dcb"
 
   url "https://github.com/SpaceCoder-Kafka/codex-co2/releases/download/v#{version.csv.first}/Codex-Co2-#{version.csv.first}-build#{version.csv.second}-#{arch}.dmg"
   name "Codex Co²"
